@@ -47,4 +47,4 @@ This Privacy Policy may be updated in future versions. Any updates will be refle
 
 ## 10. Contact
 If you have questions about this Privacy Policy, contact:
-**[your support email here]**
+**ankityadav120140@gmail.com**
