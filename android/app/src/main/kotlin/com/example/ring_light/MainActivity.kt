@@ -1,4 +1,4 @@
-package com.example.ring_light
+package com.ankit.ring_light
 
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
